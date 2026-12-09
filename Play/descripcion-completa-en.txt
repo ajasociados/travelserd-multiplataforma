@@ -1,0 +1,41 @@
+⚠️ NOTICE: TravelsERD is an independent, UNOFFICIAL app. It does not represent and is not affiliated with the Government of the Dominican Republic, the Dirección General de Migración or any other government entity. The government information it shows comes from the official sources listed at the end.
+
+TravelsERD is made for people visiting the Dominican Republic: all the practical information for your trip, in one place and in your language.
+
+🌤️ WEATHER & TIME
+Live weather and time for the city you're in, another DR city you choose and your home city, with a 6-day forecast and the time difference with the DR. Get an alert when rain is expected in the next hours.
+
+💱 CURRENCY
+See what your currency is worth in Dominican pesos (DOP), with a converter and quick table. Works offline with the last saved rate. Find banks, exchange houses and ATMs near you, with their website and map location.
+
+✈️ MY TRIP
+Save your arrival and return flights (date, time, airline, airport, hotel) with a countdown. Open the official E-Ticket portal of the Dirección General de Migración (eticket.migracion.gob.do) from the app and keep a screenshot of the QR code offline. TravelsERD does not create or process the E-Ticket: the form is filled in and submitted on the official portal, and it is free.
+
+🪪 MY INFO
+Save your personal details (passport, health, insurance) and emergency contacts, no sign-up needed. Fill them in automatically from your phone.
+
+🔒 DOCUMENTS
+Keep copies of your important documents (passport, visa, insurance, vaccines, license, tickets) protected with fingerprint, face or PIN. Everything stays on your device only.
+
+🔔 REMINDERS
+Automatic reminders to fill in your E-Ticket, check in and leave for the airport on time.
+
+🌍 LANGUAGES
+Available in Spanish, English, French, German, Italian, Portuguese and Russian.
+
+All your personal information stays on your device only: TravelsERD has no servers of its own and doesn't collect your data.
+
+📚 OFFICIAL SOURCES
+• E-Ticket (Dirección General de Migración): https://eticket.migracion.gob.do
+• Dirección General de Migración: https://migracion.gob.do
+• Dirección General de Aduanas (Customs): https://www.aduanas.gob.do
+• Ministerio de Salud Pública (Public Health): https://www.msp.gob.do
+• National Emergency System 911: https://911.gob.do
+• Politur (Tourist Police): https://politur.gob.do
+• Banco Central de la República Dominicana (official rate): https://www.bancentral.gov.do
+• Superintendencia de Bancos (authorized banks and exchange agents): https://www.sb.gob.do
+• Ministerio de Turismo (Tourism): https://www.mitur.gob.do
+Weather: Open-Meteo.com · Exchange rates: ExchangeRate-API.
+
+TravelsERD is not affiliated with any of these institutions. For official procedures, always use their official websites.
+Privacy policy: https://www.ayjasociados.com/travels2world/privacidad.html

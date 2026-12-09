@@ -1,0 +1,200 @@
+[
+ {
+  "code": "DO",
+  "es": "República Dominicana",
+  "en": "Dominican Republic",
+  "currency": "DOP",
+  "tz": "America/Santo_Domingo",
+  "cities": [
+   {
+    "name": "Santo Domingo",
+    "region": "Distrito Nacional",
+    "lat": 18.4861,
+    "lon": -69.9312
+   },
+   {
+    "name": "Punta Cana",
+    "region": "La Altagracia",
+    "lat": 18.5818,
+    "lon": -68.4043
+   },
+   {
+    "name": "Bávaro",
+    "region": "La Altagracia",
+    "lat": 18.68,
+    "lon": -68.45
+   },
+   {
+    "name": "Santiago de los Caballeros",
+    "region": "Santiago",
+    "lat": 19.4517,
+    "lon": -70.697
+   },
+   {
+    "name": "Puerto Plata",
+    "region": "Puerto Plata",
+    "lat": 19.7934,
+    "lon": -70.6884
+   },
+   {
+    "name": "La Romana",
+    "region": "La Romana",
+    "lat": 18.4273,
+    "lon": -68.9728
+   },
+   {
+    "name": "Bayahíbe",
+    "region": "La Altagracia",
+    "lat": 18.37,
+    "lon": -68.84
+   },
+   {
+    "name": "Samaná",
+    "region": "Samaná",
+    "lat": 19.205,
+    "lon": -69.336
+   },
+   {
+    "name": "Las Terrenas",
+    "region": "Samaná",
+    "lat": 19.311,
+    "lon": -69.542
+   },
+   {
+    "name": "Las Galeras",
+    "region": "Samaná",
+    "lat": 19.287,
+    "lon": -69.2
+   },
+   {
+    "name": "Sosúa",
+    "region": "Puerto Plata",
+    "lat": 19.752,
+    "lon": -70.517
+   },
+   {
+    "name": "Cabarete",
+    "region": "Puerto Plata",
+    "lat": 19.75,
+    "lon": -70.408
+   },
+   {
+    "name": "Boca Chica",
+    "region": "Santo Domingo",
+    "lat": 18.45,
+    "lon": -69.606
+   },
+   {
+    "name": "Juan Dolio",
+    "region": "San Pedro de Macorís",
+    "lat": 18.425,
+    "lon": -69.43
+   },
+   {
+    "name": "San Pedro de Macorís",
+    "region": "San Pedro de Macorís",
+    "lat": 18.461,
+    "lon": -69.308
+   },
+   {
+    "name": "Higüey",
+    "region": "La Altagracia",
+    "lat": 18.615,
+    "lon": -68.708
+   },
+   {
+    "name": "Miches",
+    "region": "El Seibo",
+    "lat": 18.983,
+    "lon": -69.048
+   },
+   {
+    "name": "Jarabacoa",
+    "region": "La Vega",
+    "lat": 19.116,
+    "lon": -70.637
+   },
+   {
+    "name": "Constanza",
+    "region": "La Vega",
+    "lat": 18.909,
+    "lon": -70.745
+   },
+   {
+    "name": "La Vega",
+    "region": "La Vega",
+    "lat": 19.222,
+    "lon": -70.529
+   },
+   {
+    "name": "Barahona",
+    "region": "Barahona",
+    "lat": 18.2085,
+    "lon": -71.1008
+   },
+   {
+    "name": "Pedernales",
+    "region": "Pedernales",
+    "lat": 18.038,
+    "lon": -71.744
+   },
+   {
+    "name": "Monte Cristi",
+    "region": "Monte Cristi",
+    "lat": 19.848,
+    "lon": -71.645
+   }
+  ],
+  "airports": [
+   {
+    "code": "SDQ",
+    "name": "Aeropuerto Internacional de Las Américas",
+    "city": "Santo Domingo"
+   },
+   {
+    "code": "PUJ",
+    "name": "Aeropuerto Internacional de Punta Cana",
+    "city": "Punta Cana"
+   },
+   {
+    "code": "STI",
+    "name": "Aeropuerto Internacional del Cibao",
+    "city": "Santiago"
+   },
+   {
+    "code": "POP",
+    "name": "Aeropuerto Internacional Gregorio Luperón",
+    "city": "Puerto Plata"
+   },
+   {
+    "code": "LRM",
+    "name": "Aeropuerto Internacional de La Romana",
+    "city": "La Romana"
+   },
+   {
+    "code": "AZS",
+    "name": "Aeropuerto Internacional Presidente Juan Bosch (El Catey)",
+    "city": "Samaná"
+   },
+   {
+    "code": "JBQ",
+    "name": "Aeropuerto Internacional La Isabela",
+    "city": "Santo Domingo"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "911"
+   }
+  ],
+  "entry": {
+   "name": "E-Ticket",
+   "url": "https://eticket.migracion.gob.do/",
+   "keepsQR": true,
+   "es": "Es el formulario electrónico obligatorio de Migración, Aduanas y Salud Pública para entrar y salir de República Dominicana por avión. Es GRATIS: no pagues en sitios que lo cobran.",
+   "en": "It is the mandatory electronic form of Immigration, Customs and Public Health to enter and leave the Dominican Republic by air. It is FREE: don't pay on websites that charge for it."
+  }
+ }
+]

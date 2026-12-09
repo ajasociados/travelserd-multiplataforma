@@ -1,0 +1,7 @@
+Ficha de Google Play de TravelsERD
+
+Política de privacidad (pegar en Play Console › Contenido de la app › Política de privacidad).
+Es la misma página que usa Travels2World:
+https://www.ayjasociados.com/travels2world/privacidad.html
+El archivo está en Hostverge: public_html/travels2world/privacidad.html (copia local: politica-privacidad.html).
+Reemplaza el enlace anterior (claude.ai/artifact/...), que podía no ser público.

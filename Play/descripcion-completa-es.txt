@@ -1,0 +1,41 @@
+⚠️ AVISO: TravelsERD es una app independiente y NO oficial. No representa ni está afiliada al Gobierno de la República Dominicana, a la Dirección General de Migración ni a ninguna otra entidad del gobierno. La información del gobierno que muestra viene de las fuentes oficiales listadas al final.
+
+TravelsERD es la app pensada para quien visita la República Dominicana: toda la información práctica de tu viaje, en un solo lugar y en tu idioma.
+
+🌤️ CLIMA Y HORA
+Clima y hora en vivo de la ciudad donde estás, de otra ciudad de RD que elijas y de tu ciudad de origen, con pronóstico de 6 días y la diferencia horaria con RD. Recibe un aviso si se espera lluvia en las próximas horas.
+
+💱 DIVISAS
+Consulta cuánto vale tu moneda en pesos dominicanos (DOP), con convertidor y tabla rápida. Funciona sin conexión con la última tasa guardada. Encuentra bancos, casas de cambio y cajeros cerca de ti, con su sitio web y ubicación en el mapa.
+
+✈️ MI VIAJE
+Guarda tu vuelo de llegada y de regreso (fecha, hora, aerolínea, aeropuerto, hotel) con cuenta regresiva. Abre el portal oficial del E-Ticket de la Dirección General de Migración (eticket.migracion.gob.do) desde la app y guarda la captura del código QR para tenerla sin conexión. TravelsERD no crea ni procesa el E-Ticket: el formulario se llena y se envía en el portal oficial, y es gratis.
+
+🪪 MIS DATOS
+Guarda tus datos personales (pasaporte, salud, seguro) y tus contactos de emergencia, sin necesidad de registrarte. Complétalos automáticamente desde tu teléfono.
+
+🔒 DOCUMENTOS
+Guarda copias de tus documentos importantes (pasaporte, visa, seguro, vacunas, licencia, boletos) protegidas con huella, rostro o PIN. Todo se guarda solo en tu dispositivo.
+
+🔔 RECORDATORIOS
+Avisos automáticos para hacer tu E-Ticket, hacer el check-in y salir a tiempo hacia el aeropuerto.
+
+🌍 IDIOMAS
+Disponible en español, inglés, francés, alemán, italiano, portugués y ruso.
+
+Toda tu información personal se guarda únicamente en tu dispositivo: TravelsERD no tiene servidores propios ni recolecta tus datos.
+
+📚 FUENTES OFICIALES
+• E-Ticket (Dirección General de Migración): https://eticket.migracion.gob.do
+• Dirección General de Migración: https://migracion.gob.do
+• Dirección General de Aduanas: https://www.aduanas.gob.do
+• Ministerio de Salud Pública: https://www.msp.gob.do
+• Sistema Nacional de Emergencias 911: https://911.gob.do
+• Politur (Policía de Turismo): https://politur.gob.do
+• Banco Central de la República Dominicana (tasa oficial): https://www.bancentral.gov.do
+• Superintendencia de Bancos (entidades y agentes de cambio autorizados): https://www.sb.gob.do
+• Ministerio de Turismo: https://www.mitur.gob.do
+Clima: Open-Meteo.com · Tasas de cambio: ExchangeRate-API.
+
+TravelsERD no está afiliada a ninguna de estas instituciones. Para trámites oficiales, usa siempre sus sitios web oficiales.
+Política de privacidad: https://www.ayjasociados.com/travels2world/privacidad.html
